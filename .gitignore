@@ -1,0 +1,9 @@
+node_modules
+dist
+.DS_Store
+*.local
+.vite
+__pycache__
+*.pyc
+.python-version
+public/data
